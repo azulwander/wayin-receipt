@@ -2,7 +2,7 @@
 ![rank](https://make.fun/badge/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382/azulwander/wayin-receipt/rank.svg)
 ![reward](https://make.fun/badge/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382/azulwander/wayin-receipt/reward.svg)
 
-Bounty: https://make.fun/bounty/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382
+[Bounty page](https://make.fun/bounty/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382)
 
 # The Wayin Receipt — entry by azulwander
 
